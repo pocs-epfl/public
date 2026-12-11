@@ -1,6 +1,6 @@
 # EPFL CS-522: Principles of Computer Systems
 
-_Last updated: November 27, 2026_
+_Last updated: December 11, 2026_
 
 
 ## Description
